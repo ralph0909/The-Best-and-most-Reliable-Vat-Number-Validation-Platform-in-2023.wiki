@@ -1,0 +1,5 @@
+The VAT registration number consists of four to fifteen digits. The county code's first two letters are followed by two through thirteen additional characters. When selling B2B, verifying VAT numbers is an essential part of tax compliance. Continue reading to find out how this affects your firm and how to determine if a company is registered for VAT.
+VAT number USA
+In reality, the USA has no VAT numbers! The sales tax is a separate type of consumption tax used in the United States.
+Businesses in the USA are given a business tax ID as well as a sales tax permit, sometimes known as a seller's permit, in place of a [VAT number checker](https://vatcheck.io/register). Businesses have a unique tax ID for each state where they are registered since sales tax operates on a state level (rather than a federal level).
+If the company that is purchasing from you states that it is tax-exempt, you should nevertheless verify these tax IDs.
